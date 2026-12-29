@@ -6,12 +6,17 @@ Expected: the browser tab title is "Swag Labs".
 from selenium import webdriver
 
 driver = webdriver.Chrome()
-driver.get("https://www.saucedemo.com")
 
-print(driver.title)
+try:
+    driver.get("https://www.saucedemo.com")
 
-assert "Swag Labs" == driver.title, f"Wrong Title: {driver.title}"
-print("Title test passed")
+    assert "saucedemo" in driver.current_url, f"Wrong page: {driver.current_url}"
+    print("URL test passed ✅")
 
+    print(driver.title)
 
-driver.quit()
+    assert "Swag Labs" == driver.title, f"Wrong Title: {driver.title}"
+    print("Title test passed")
+
+finally:
+  driver.quit()

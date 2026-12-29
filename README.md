@@ -14,8 +14,7 @@ for my upcoming pytest + Page Object Model framework.
 ## ✅ What's covered so far
 | # | Test | Website | What it checks |
 |---|------|---------|----------------|
-| 1 | `test_open_site.py` | [SauceDemo](https://www.saucedemo.com) | Page opens and the title is correct |
-
+| 1 | `test_open_site.py` | [SauceDemo](https://www.saucedemo.com) | Page opens, title and URL are correct; browser always closes (try/finally) |
 ## ▶️ How to run
 1. Clone this repository
 2. Install the requirements: `python -m pip install -r requirements.txt`
