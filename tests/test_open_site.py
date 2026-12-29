@@ -19,4 +19,4 @@ try:
     print("Title test passed")
 
 finally:
-  driver.quit()
+    driver.quit()
