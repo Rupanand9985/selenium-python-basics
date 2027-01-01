@@ -1,0 +1,6 @@
+"""
+Test: select the second option from a dropdown.
+Expected: "Option 2" is selected.
+"""
+
+from selenium import
